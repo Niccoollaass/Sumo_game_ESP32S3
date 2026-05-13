@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/my_game.dir/src/main.cpp.o CMakeFiles/my_game.dir/src/mqtt_handler.cpp.o CMakeFiles/my_game.dir/src/renderer.cpp.o -o my_game  /usr/lib/x86_64-linux-gnu/libsfml-graphics.so.2.6.1 /usr/lib/x86_64-linux-gnu/libsfml-window.so.2.6.1 /usr/lib/x86_64-linux-gnu/libsfml-system.so.2.6.1 -lpaho-mqttpp3 -lpaho-mqtt3as 
